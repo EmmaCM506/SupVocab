@@ -31,11 +31,13 @@ create table user_words (
   -- futuro (repeticion espaciada): next_review_at, ease, interval_days, etc.
 );
 
--- Sopas confirmadas por el usuario (para "primeras 3 sopas completadas").
+-- opened_at: la persona abrio el enlace (desbloquea la siguiente sopa).
+-- completed_at: confirmo sus palabras (cuenta para "primeras 3 sopas completadas").
 create table user_units (
   user_id      uuid not null references auth.users(id) on delete cascade,
   unit_code    text not null references units(code) on delete cascade,
-  completed_at timestamptz not null default now(),
+  opened_at    timestamptz not null default now(),
+  completed_at timestamptz,
   primary key (user_id, unit_code)
 );
 
@@ -59,7 +61,7 @@ on conflict (code) do nothing;
 
 create view my_stats with (security_invoker = true) as
 select
-  (select count(*) from user_units where user_id = auth.uid()) as units_completed,
+  (select count(*) from user_units where user_id = auth.uid() and completed_at is not null) as units_completed,
   (select count(*) from user_words where user_id = auth.uid()) as words_added;
 
 create view my_achievements with (security_invoker = true) as
@@ -75,16 +77,33 @@ language plpgsql
 security invoker
 as $$
 begin
-  insert into user_units (user_id, unit_code)
-  values (auth.uid(), p_unit)
-  on conflict do nothing;
+  insert into user_units (user_id, unit_code, completed_at)
+  values (auth.uid(), p_unit, now())
+  on conflict (user_id, unit_code)
+  do update set completed_at = coalesce(user_units.completed_at, now());
 
+  -- la BD refleja la ultima confirmacion: quita lo que se desmarco...
+  delete from user_words uw
+  using words w
+  where uw.word_id = w.id and uw.user_id = auth.uid()
+    and w.unit_code = p_unit and not (w.id = any(p_word_ids));
+
+  -- ...y agrega lo marcado (reescanear no duplica)
   insert into user_words (user_id, word_id)
-  select auth.uid(), w.id
-  from words w
+  select auth.uid(), w.id from words w
   where w.unit_code = p_unit and w.id = any(p_word_ids)
   on conflict do nothing;
 end;
+$$;
+
+-- Registra que la persona abrio la sopa (desbloquea la siguiente).
+create or replace function open_unit(p_unit text)
+returns void
+language sql
+security invoker
+as $$
+  insert into user_units (user_id, unit_code) values (auth.uid(), p_unit)
+  on conflict do nothing;
 $$;
 
 -- ========== Seguridad (Row Level Security) ==========

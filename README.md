@@ -39,3 +39,10 @@ Solo requiere Python 3.8+, sin dependencias externas.
 | `words[]` | `term`, `translation`, `example` (opcional) |
 
 Las tildes y espacios se quitan al colocar la palabra en la cuadricula (`azúcar` → `AZUCAR`).
+
+## Supabase
+
+1. SQL Editor: ejecutar `db/schema.sql` y luego `db/seeds/seed_units.sql`.
+2. Authentication > Sign In / Providers > Email: desactivar *Confirm email* mientras se prueba.
+3. `cp web/.env.example web/.env.local` y completar URL + publishable key.
+4. `cd web && npm install && npm run dev`.
