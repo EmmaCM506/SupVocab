@@ -1,0 +1,106 @@
+{
+  "code": "e1-a1-01",
+  "size": 12,
+  "seed": 1101,
+  "difficulty": "easy",
+  "grid": [
+    "HJTDSBMQITQW",
+    "ZGOGUAJCBJBQ",
+    "TTMLGNTHAUNZ",
+    "YGAXAAGICRAC",
+    "XVTVRNJCCINE",
+    "DROSOAHKHCSW",
+    "KOOFEBAEEEPX",
+    "MJLRJXRNEWIJ",
+    "IEEGGMZZSAOV",
+    "LPSLNDKYETQM",
+    "KSAPPLEBREAD",
+    "QTBUTTERGRTM"
+  ],
+  "placements": [
+    {
+      "term": "apple",
+      "word": "APPLE",
+      "row": 10,
+      "col": 2,
+      "direction": "E"
+    },
+    {
+      "term": "bread",
+      "word": "BREAD",
+      "row": 10,
+      "col": 7,
+      "direction": "E"
+    },
+    {
+      "term": "cheese",
+      "word": "CHEESE",
+      "row": 4,
+      "col": 8,
+      "direction": "S"
+    },
+    {
+      "term": "milk",
+      "word": "MILK",
+      "row": 7,
+      "col": 0,
+      "direction": "S"
+    },
+    {
+      "term": "egg",
+      "word": "EGG",
+      "row": 8,
+      "col": 2,
+      "direction": "E"
+    },
+    {
+      "term": "rice",
+      "word": "RICE",
+      "row": 3,
+      "col": 9,
+      "direction": "S"
+    },
+    {
+      "term": "chicken",
+      "word": "CHICKEN",
+      "row": 1,
+      "col": 7,
+      "direction": "S"
+    },
+    {
+      "term": "water",
+      "word": "WATER",
+      "row": 7,
+      "col": 9,
+      "direction": "S"
+    },
+    {
+      "term": "banana",
+      "word": "BANANA",
+      "row": 0,
+      "col": 5,
+      "direction": "S"
+    },
+    {
+      "term": "tomato",
+      "word": "TOMATO",
+      "row": 0,
+      "col": 2,
+      "direction": "S"
+    },
+    {
+      "term": "butter",
+      "word": "BUTTER",
+      "row": 11,
+      "col": 2,
+      "direction": "E"
+    },
+    {
+      "term": "sugar",
+      "word": "SUGAR",
+      "row": 0,
+      "col": 4,
+      "direction": "S"
+    }
+  ]
+}

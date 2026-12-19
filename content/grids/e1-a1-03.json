@@ -1,0 +1,106 @@
+{
+  "code": "e1-a1-03",
+  "size": 12,
+  "seed": 1103,
+  "difficulty": "medium",
+  "grid": [
+    "DZQNUFLOORLE",
+    "OISDVWOEKOOQ",
+    "OCWESTAIRSVB",
+    "RHLVNPBCSPAE",
+    "BAGGVLAPSYLW",
+    "EIAKAXTVGBBA",
+    "DRRIUTHFAXWL",
+    "RDDTNJRTKHIL",
+    "OHECIIOXGZNM",
+    "OANHFJOODIDY",
+    "MJPEJPMGXGOZ",
+    "JRTNHROOFGWX"
+  ],
+  "placements": [
+    {
+      "term": "kitchen",
+      "word": "KITCHEN",
+      "row": 5,
+      "col": 3,
+      "direction": "S"
+    },
+    {
+      "term": "bedroom",
+      "word": "BEDROOM",
+      "row": 4,
+      "col": 0,
+      "direction": "S"
+    },
+    {
+      "term": "window",
+      "word": "WINDOW",
+      "row": 6,
+      "col": 10,
+      "direction": "S"
+    },
+    {
+      "term": "door",
+      "word": "DOOR",
+      "row": 0,
+      "col": 0,
+      "direction": "S"
+    },
+    {
+      "term": "table",
+      "word": "TABLE",
+      "row": 7,
+      "col": 7,
+      "direction": "NE"
+    },
+    {
+      "term": "chair",
+      "word": "CHAIR",
+      "row": 2,
+      "col": 1,
+      "direction": "S"
+    },
+    {
+      "term": "garden",
+      "word": "GARDEN",
+      "row": 4,
+      "col": 2,
+      "direction": "S"
+    },
+    {
+      "term": "bathroom",
+      "word": "BATHROOM",
+      "row": 3,
+      "col": 6,
+      "direction": "S"
+    },
+    {
+      "term": "roof",
+      "word": "ROOF",
+      "row": 11,
+      "col": 5,
+      "direction": "E"
+    },
+    {
+      "term": "floor",
+      "word": "FLOOR",
+      "row": 0,
+      "col": 5,
+      "direction": "E"
+    },
+    {
+      "term": "wall",
+      "word": "WALL",
+      "row": 4,
+      "col": 11,
+      "direction": "S"
+    },
+    {
+      "term": "stairs",
+      "word": "STAIRS",
+      "row": 2,
+      "col": 4,
+      "direction": "E"
+    }
+  ]
+}

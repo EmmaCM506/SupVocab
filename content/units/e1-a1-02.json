@@ -1,0 +1,26 @@
+{
+  "code": "e1-a1-02",
+  "edition": 1,
+  "level": "A1",
+  "theme": "animals",
+  "title": "Animals",
+  "language_target": "en",
+  "language_base": "es",
+  "grid_size": 12,
+  "difficulty": "easy",
+  "seed": 1102,
+  "words": [
+    { "term": "dog",    "translation": "perro" },
+    { "term": "cat",    "translation": "gato" },
+    { "term": "horse",  "translation": "caballo" },
+    { "term": "bird",   "translation": "pájaro" },
+    { "term": "fish",   "translation": "pez" },
+    { "term": "rabbit", "translation": "conejo" },
+    { "term": "monkey", "translation": "mono" },
+    { "term": "sheep",  "translation": "oveja" },
+    { "term": "mouse",  "translation": "ratón" },
+    { "term": "tiger",  "translation": "tigre" },
+    { "term": "snake",  "translation": "serpiente" },
+    { "term": "turtle", "translation": "tortuga" }
+  ]
+}

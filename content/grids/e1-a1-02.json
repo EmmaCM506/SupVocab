@@ -1,0 +1,106 @@
+{
+  "code": "e1-a1-02",
+  "size": 12,
+  "seed": 1102,
+  "difficulty": "easy",
+  "grid": [
+    "FIVTROXJPRCW",
+    "ZYTIVDJSZAWG",
+    "DTISDBSMHBBT",
+    "QUGNJYHOOBUH",
+    "GREASQEURIZN",
+    "PTRKBSESSTYL",
+    "ZLQEFRPEEOAD",
+    "ZEMONKEYREDQ",
+    "TBVDWJJLCWXY",
+    "BIRDHEKBANWX",
+    "FISHJYRZTDOG",
+    "CLCRQFJGEKAI"
+  ],
+  "placements": [
+    {
+      "term": "dog",
+      "word": "DOG",
+      "row": 10,
+      "col": 9,
+      "direction": "E"
+    },
+    {
+      "term": "cat",
+      "word": "CAT",
+      "row": 8,
+      "col": 8,
+      "direction": "S"
+    },
+    {
+      "term": "horse",
+      "word": "HORSE",
+      "row": 2,
+      "col": 8,
+      "direction": "S"
+    },
+    {
+      "term": "bird",
+      "word": "BIRD",
+      "row": 9,
+      "col": 0,
+      "direction": "E"
+    },
+    {
+      "term": "fish",
+      "word": "FISH",
+      "row": 10,
+      "col": 0,
+      "direction": "E"
+    },
+    {
+      "term": "rabbit",
+      "word": "RABBIT",
+      "row": 0,
+      "col": 9,
+      "direction": "S"
+    },
+    {
+      "term": "monkey",
+      "word": "MONKEY",
+      "row": 7,
+      "col": 2,
+      "direction": "E"
+    },
+    {
+      "term": "sheep",
+      "word": "SHEEP",
+      "row": 2,
+      "col": 6,
+      "direction": "S"
+    },
+    {
+      "term": "mouse",
+      "word": "MOUSE",
+      "row": 2,
+      "col": 7,
+      "direction": "S"
+    },
+    {
+      "term": "tiger",
+      "word": "TIGER",
+      "row": 1,
+      "col": 2,
+      "direction": "S"
+    },
+    {
+      "term": "snake",
+      "word": "SNAKE",
+      "row": 2,
+      "col": 3,
+      "direction": "S"
+    },
+    {
+      "term": "turtle",
+      "word": "TURTLE",
+      "row": 2,
+      "col": 1,
+      "direction": "S"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+e1-a1-03 | Around the house | nivel A1 | seed 1103
+
+D Z Q N U F L O O R L E
+O I S D V W O E K O O Q
+O C W E S T A I R S V B
+R H L V N P B C S P A E
+B A G G V L A P S Y L W
+E I A K A X T V G B B A
+D R R I U T H F A X W L
+R D D T N J R T K H I L
+O H E C I I O X G Z N M
+O A N H F J O O D I D Y
+M J P E J P M G X G O Z
+J R T N H R O O F G W X
+
+Palabras:
+  KITCHEN      cocina
+  BEDROOM      dormitorio
+  WINDOW       ventana
+  DOOR         puerta
+  TABLE        mesa
+  CHAIR        silla
+  GARDEN       jardín
+  BATHROOM     baño
+  ROOF         techo
+  FLOOR        piso
+  WALL         pared
+  STAIRS       escaleras

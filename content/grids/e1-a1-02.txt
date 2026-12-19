@@ -1,0 +1,28 @@
+e1-a1-02 | Animals | nivel A1 | seed 1102
+
+F I V T R O X J P R C W
+Z Y T I V D J S Z A W G
+D T I S D B S M H B B T
+Q U G N J Y H O O B U H
+G R E A S Q E U R I Z N
+P T R K B S E S S T Y L
+Z L Q E F R P E E O A D
+Z E M O N K E Y R E D Q
+T B V D W J J L C W X Y
+B I R D H E K B A N W X
+F I S H J Y R Z T D O G
+C L C R Q F J G E K A I
+
+Palabras:
+  DOG          perro
+  CAT          gato
+  HORSE        caballo
+  BIRD         pájaro
+  FISH         pez
+  RABBIT       conejo
+  MONKEY       mono
+  SHEEP        oveja
+  MOUSE        ratón
+  TIGER        tigre
+  SNAKE        serpiente
+  TURTLE       tortuga

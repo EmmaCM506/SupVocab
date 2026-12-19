@@ -1,0 +1,28 @@
+e1-a1-01 | Food and drinks | nivel A1 | seed 1101
+
+H J T D S B M Q I T Q W
+Z G O G U A J C B J B Q
+T T M L G N T H A U N Z
+Y G A X A A G I C R A C
+X V T V R N J C C I N E
+D R O S O A H K H C S W
+K O O F E B A E E E P X
+M J L R J X R N E W I J
+I E E G G M Z Z S A O V
+L P S L N D K Y E T Q M
+K S A P P L E B R E A D
+Q T B U T T E R G R T M
+
+Palabras:
+  APPLE        manzana
+  BREAD        pan
+  CHEESE       queso
+  MILK         leche
+  EGG          huevo
+  RICE         arroz
+  CHICKEN      pollo
+  WATER        agua
+  BANANA       banano
+  TOMATO       tomate
+  BUTTER       mantequilla
+  SUGAR        azúcar
